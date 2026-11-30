@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi there! 👋 I'm an Aspiring AI/ML Engineer
 
-<!--
-**priyagill-codes/priyagill-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student | BCA Graduate
 
-Here are some ideas to get you started:
+💻 Passionate about Python, Machine Learning, and Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- Currently strengthening my Python and Machine Learning skills.
+- Exploring Data Analysis, AI/ML, and software development.
+- Building practical projects to develop real-world problem-solving skills.
+- Always eager to learn new technologies and collaborate.
+
+🛠️ Technical Skills
+
+- **Programming:** Python
+- **Data Analysis:** NumPy, Pandas, Matplotlib
+- **Database:** SQL
+- **Tools:** PyCharm, Jupyter Notebook, Git, GitHub
+
+📌 Current Focus
+
+- Machine Learning
+- Data Analysis
+- Building Python projects
+- Improving problem-solving skills
+
+🤝 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/priya-gill-8210b428b
+
+*Learning, building, and growing one project at a time.* 🚀
